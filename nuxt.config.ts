@@ -59,6 +59,11 @@ const manifestIcons = [
 export default defineNuxtConfig({
 	site: { url: 'blog.skyra.pw' },
 	modules: ['@nuxtjs/sitemap', '@nuxt/content', '@nuxtjs/tailwindcss', '@vite-pwa/nuxt'],
+	content: {
+		experimental: {
+			sqliteConnector: 'native'
+		}
+	},
 	pwa: {
 		registerType: 'autoUpdate',
 		includeManifestIcons: false,
